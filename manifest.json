@@ -1,0 +1,25 @@
+{
+  "name": "Rx Codex — Pharmacy Library",
+  "short_name": "Rx Codex",
+  "description": "Rx Codex: ECU 3rd Year Pharmacy Master Library, MCQs, Traps & Daily Routine",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#020617",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
