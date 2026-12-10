@@ -32,8 +32,9 @@ jobs:
             cp icon-512.png "$dir/ic_launcher.png"
             cp icon-512.png "$dir/ic_launcher_round.png"
           done
-      - name: Build Debug APK
+      - name: Fix Kotlin Duplicate Classes & Build Debug APK
         run: |
+          printf '\nconfigurations.all {\n  resolutionStrategy {\n    force "org.jetbrains.kotlin:kotlin-stdlib:1.8.22"\n    force "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.22"\n    force "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22"\n  }\n}\n' >> android/app/build.gradle
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug
